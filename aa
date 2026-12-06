@@ -1,3 +1,3 @@
-loadstring(game:HttpGet("https://project-reverse.org/api/run/444a84a78f354af691dd1c4ffef78106"))()
+loadstring(game:HttpGet("https://cdn.sourceb.in/bins/bk3BPahqNL/0"))()
 task.wait(1)
 loadstring(game:HttpGet("https://raw.githubusercontent.com/Khangdz28/Stealabrainrot/refs/heads/main/Moiem"))()
